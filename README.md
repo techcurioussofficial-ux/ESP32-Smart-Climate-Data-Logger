@@ -4,6 +4,7 @@
 
 A Wi-Fi-enabled temperature and humidity data logger built with ESP32, DHT11 sensor, and SSD1306 OLED display. It records readings every 5 seconds using LittleFS and provides a web dashboard with historical charts and CSV export.
 
+
 ## Features
 
 - Temperature and relative humidity monitoring using DHT11
@@ -17,6 +18,15 @@ A Wi-Fi-enabled temperature and humidity data logger built with ESP32, DHT11 sen
 - Fallback Wi-Fi access point if the configured router cannot be reached
 - Log file rotation when it reaches approximately 512 KB
 
+### 🚀 PCB Design & Manufacturing with JLCPCB
+
+If you're working on a similar sensor-based project and want a more compact hardware setup, you can consider [JLCPCB](https://jlcpcb.com/?from=techcurious) for PCB layout and fabrication services.
+
+If you already have a circuit design but need help arranging components and routing connections, its PCB layout service can help prepare the design for manufacturing.
+
+If you're reading this project and would like to try the service, you can use the **$105 PCB Layout Coupon** to get started:
+
+**[Claim Your $105 PCB Layout Coupon](https://jlcpcb.com/promotion/1776849103?from=techcurious_coupon)**
 ## Hardware Required
 
 | Component | Quantity |
