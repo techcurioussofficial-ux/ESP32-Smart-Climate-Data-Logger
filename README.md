@@ -1,6 +1,7 @@
 # ESP32 Smart Climate Data Logger 🌡️📊
 
 A Wi-Fi-enabled temperature and humidity data logger built with an ESP32, DHT11 sensor, and 0.96-inch SSD1306 I2C OLED display. It records readings every 5 seconds to the ESP32's internal flash filesystem (LittleFS), displays live values on the OLED, and provides a mobile-friendly web dashboard with historical charts and CSV export.
+
 ![ESP32 Smart Climate Data Logger](Images/Project_Setup.png)
 
 ## Features
