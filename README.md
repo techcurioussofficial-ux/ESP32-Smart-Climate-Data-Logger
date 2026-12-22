@@ -4,15 +4,6 @@
 
 A Wi-Fi-enabled temperature and humidity data logger built with ESP32, DHT11 sensor, and SSD1306 OLED display. It records readings every 5 seconds using LittleFS and provides a web dashboard with historical charts and CSV export.
 
-## Circuit Wiring Diagram
-
-![ESP32 Wiring Diagram](Wiring_Diagram.png)
-
-## Web Dashboard
-
-![Climate Monitoring Dashboard](Dashboard.png)
-
-
 ## Features
 
 - Temperature and relative humidity monitoring using DHT11
@@ -37,6 +28,10 @@ A Wi-Fi-enabled temperature and humidity data logger built with ESP32, DHT11 sen
 | USB data cable | 1 |
 
 ## Circuit Connections
+## Circuit Wiring Diagram
+
+![ESP32 Wiring Diagram](Wiring_Diagram.png)
+
 
 ### DHT11
 
@@ -104,6 +99,10 @@ If the configured router connection is not available, the ESP32 starts its own a
 | Dashboard URL | `http://192.168.4.1` |
 
 Connect your phone to this access point and open the dashboard URL. In fallback AP mode, internet-based NTP time synchronization will not be available; timestamps may show `Time not synced` until time is synchronized.
+
+## Web Dashboard
+
+![Climate Monitoring Dashboard](Dashboard.png)
 
 ## Dashboard
 
